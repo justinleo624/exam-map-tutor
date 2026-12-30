@@ -1,0 +1,4 @@
+interface:
+  display_name: "期末突击 · 从思维导图到真题"
+  short_description: "先用历年卷和课件理清教学顺序，再逐篇讲解，用少量回测修正学习路线"
+  default_prompt: "用 $exam-map-tutor 帮我复习这门课。先根据我上传的课件和历年卷梳理全局，讲清先学什么、为什么，再逐篇带我学，隔一段用少量真题回测。"
